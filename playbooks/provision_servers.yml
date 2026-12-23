@@ -1,5 +1,5 @@
 ---
-- hosts: cluster
+- hosts: full_cluster
   become: yes
   roles:
     - system_upgrade
